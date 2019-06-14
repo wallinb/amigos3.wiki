@@ -52,9 +52,8 @@ The commands in the table below are available to run the amigos software of the 
   |-g_off| --gps_off |    GPS off |-| 
   |-w_on| --weather_on  | Weather station on  |-|
   |-w_off| --weather_off | Weather station off |-| 
-  |-off| --power_off |  power down all peripherals|-|  
+  |-off| --power_off |  power down all peripherals and shut off the board|-|  
   |-on| --power_on |      power up all peripherals  |-|
-
 |  Short cmd | Long cmd | Description|Avail|
 |------------|----------|-------------|---|
 |Control Camera:|  |Control camera position, take pictures and more |-|
@@ -83,7 +82,7 @@ Ex: to take a snapshot run: amigos camera -snap
 - Write cpp code for the camera using onvif protocol  
 - Debug the onvif python code for the camera.  
 - Wrote python code for the camera to solve the memory issue encounter while running the initial code on the board  
-- Tested the new python code on the tritron board. The test was successful. The code consumes about 15 Mo of ram memory versus the 70 Mo ram initially (which crash the board). It took 5s for the tritron to take a picture, 15s to from position x=180,y=-90 to x=0,y=0 and 25s to execute above operation combined. The camera code is considered completed and is ready for use to set scheduling events and more. I was noticed that the zoom function of the camera can only work in the abosloute move set up. That is the camera cannot zoom when  
+- Tested the new python code on the tritron board. The test was successful. The code consumes about 15 Mo of ram memory versus the 70 Mo ram initially (which crash the board). It took 5s for the tritron to take a picture, 15s to from position x=180,y=-90 to x=0,y=0 and 25s to execute above operation combined. The camera code is considered completed and is ready for use to set scheduling events and more. I was noticed that the zoom function of the camera can only work on absolute move set up. That is the camera cannot zoom when  
  operating  on relative move set up  
 - Updated the IP address of all camera to 192.168.1.108. The password of all the cameras is the same.  
 - Created a new pull request for a merger to the master branch.  
