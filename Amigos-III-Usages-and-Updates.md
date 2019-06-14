@@ -10,7 +10,7 @@ Here are the IPs for the peripheral that are using Ethernet communication protoc
 |------------|-------------|---------|  
 |192.168.1.108|Camera|80|  
 |192.168.1.80|Tritron|22|  
-|192.168.1.30|CR1000x|(later)|  
+|192.168.1.30|CR1000x|6785|  
 
 # Usages
 The commands in the table below are available to run the amigos software of the Triton. It is important to note that not all the commands are available at this time  
