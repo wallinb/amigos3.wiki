@@ -70,4 +70,10 @@ The amigos commands are made easy to remember, it uses the python 2.6 argument p
 - Updated the IP address of all camera to 192.168.1.108. The password of all the cameras is the same.  
 - Created a new pull request for a merger to the master branch.  
 - ### Remarks: 
-- The camera rotates 360 degrees in the pan direction, 0 to 180 degrees and 0 t0 -180 The x=0 and y=0 is located at the cable connection on the camera. The till movement happened with 0 t0 45 degrees and 0 to -45 degrees. At 0 degree in the tilt, the camera lens faces the horizontal (straight) direction and -45 is upward while 45 is downward.
+- The camera rotates 360 degrees in the pan direction, 0 to 180 degrees and 0 t0 -180 The x=0 and y=0 is located at the cable connection on the camera. The till movement happened with 0 t0 45 degrees and 0 to -45 degrees. At 0 degree in the tilt, the camera lens faces the horizontal (straight) direction and -45 is upward while 45 is downward.  
+## Week of 06/09/2019  
+- Update firmware on GPS module of amigos A
+- Updated the power management GPIO script  
+- Tested the CR1000x python library with success on Linux desktop   
+- Restructured the GitHub file for better workflow  
+- Set up all the amigos' module to run the current code (cron, network, file system)
