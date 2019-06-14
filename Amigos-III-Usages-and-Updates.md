@@ -54,6 +54,8 @@ The commands in the table below are available to run the amigos software of the 
   |-w_off| --weather_off | Weather station off |-| 
   |-off| --power_off |  power down all peripherals and shut off the board|-|  
   |-on| --power_on |      power up all peripherals  |-|
+
+
 |  Short cmd | Long cmd | Description|Avail|
 |------------|----------|-------------|---|
 |Control Camera:|  |Control camera position, take pictures and more |-|
