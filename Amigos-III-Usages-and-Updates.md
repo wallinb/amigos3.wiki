@@ -4,62 +4,80 @@ The Titron board run on Linux, thus some functionality can only be accessed usin
 
 
 # IP Table  
-|  IP| Equipement | port|  
+Here are the IPs for the peripheral that are using Ethernet communication protocol. The ports are not needed to establish any communication, however, the CR1000x has a dedicated port which is required for the python library to be able to query the data from the server.  
+
+|  IP| Equipment | port|  
 |------------|-------------|---------|  
 |192.168.1.108|Camera|80|  
 |192.168.1.80|Tritron|22|  
 |192.168.1.30|CR1000x|(later)|  
 
 # Usages
-|  Short cmd | Long cmd | Description|
-|------------|----------|-------------|
- | schedule|              |View all pending schedule  |
-  |-s| --summer|          View summer schedule | 
- | -w| --winter  |        View winter schedule  |
+The commands in the table below are available to run the amigos software of the Triton. It is important to note that not all the commands are available at this time  
 
-|  Short cmd | Long cmd | Description|
-|------------|----------|-------------|
-|Read weather:  | |show weather data  |
-  |weather |             | View all data saved  |
-  |-a |                   |Show actual weather|  
+## Legends :
+(-) Available  
+(x) Not Available  
 
-|  Short cmd | Long cmd | Description|
-|------------|----------|-------------|
-|Set Watchdog: | |Change watch dog setup | 
-  |watchdog  ||            |View running watchdog setting  |
-  |-u|--update |         update the watchdog cycle|  
-  |-sl| --sleep |         Put board to sleep | 
-  |-d| --deactivate |     |deactivate watchdog from auto update  |
+## Commands Table
 
-|  Short cmd | Long cmd | Description|
-|------------|----------|-------------|
-|Power Control:  ||Control power on gpio pins  |
-  |power |              |  Need one of the secondary arguments bellow  |
-  |-r_on| --router_on |   Router on  |
-  |-r_off| --router_off | Router off  |
-  |-g_on| --gps_on |      GPS on  |
-  |-g_off| --gps_off |    GPS off | 
-  |-w_on| --weather_on  | Weather station on  |
-  |-w_off| --weather_off | Weather station off | 
-  |-off| --power_off |  power down all peripherals|  
-  |-on| --power_on |      power up all peripherals  |
 
-|  Short cmd | Long cmd | Description|
-|------------|----------|-------------|
-|Control Camera:|  |Control camera position, take pictures and more | 
- | camera       ||         required a secondary command  |
+|  Short cmd | Long cmd | Description|Avail|
+|------------|----------|-------------|---|
+ | schedule|              |View all pending schedule  |x|
+  |-s| --summer|          View summer schedule | x|
+ | -w| --winter  |        View winter schedule  |x|
 
-|  Short cmd | Long cmd | Description|
-|------------|----------|-------------|
-|Help:  ||show help menu | 
-  |-h| --help|            Show this menu | 
+|  Short cmd | Long cmd | Description|Avail|
+|------------|----------|-------------|----|
+|Read weather:  | |show weather data  |x|
+  |weather |             | View all data saved  |x|
+  |-a |                   |Show actual weather|x| 
 
-The amigos commands are made easy to remember, it uses the python 2.6 argument parser library. As of now, software can be run just by typing amigos from any directory on the titron. as showed below:
+|  Short cmd | Long cmd | Description|Avail|
+|------------|----------|-------------|---|
+|Set Watchdog: | |Change watchdog setup |-| 
+  |watchdog  ||            |View running watchdog setting  |-|
+  |-u|--update |         update the watchdog cycle|-|  
+  |-sl| --sleep |         Put board to sleep |-| 
+  |-d| --deactivate |     |deactivate watchdog from auto update  |-|
+
+|  Short cmd | Long cmd | Description|Avail|
+|------------|----------|-------------|---|
+|Power Control:  ||Control power on gpio pins  |-|
+  |power |              |  Need one of the secondary arguments bellow  |-|
+  |-r_on| --router_on |   Router on  |-|
+  |-r_off| --router_off | Router off  |-|
+  |-g_on| --gps_on |      GPS on  |-|
+  |-g_off| --gps_off |    GPS off |-| 
+  |-w_on| --weather_on  | Weather station on  |-|
+  |-w_off| --weather_off | Weather station off |-| 
+  |-off| --power_off |  power down all peripherals|-|  
+  |-on| --power_on |      power up all peripherals  |-|
+
+|  Short cmd | Long cmd | Description|Avail|
+|------------|----------|-------------|---|
+|Control Camera:|  |Control camera position, take pictures and more |-|
+ | camera       ||         Required a secondary command  |-|
+ | -t      |--tilt|         Tilt lcamera. Required a tilt value in degree 0 to 45 or 0 to -45  |-|
+ |-p   |--pan|   Pan camera. Required a pan value in degree 0 to 180 or 0 to -180|-|
+ |-snap      |--snapshot|         Take a snapshop. Pictures are saved in the picture folder  |-|
+ | -z   |--zoom|         zoom in. required a zoom value in percent |-|
+ | -combo |--combine_move| make combined move. The commad required pan,tilt,zoom (in that order) values. Ex: 40,-10,60 |-|
+
+
+|  Short cmd | Long cmd | Description|Avail|
+|------------|----------|-------------|---|
+|Help:  ||show help menu |-| 
+  |-h| --help|            Show this menu |-| 
+
+The amigos' commands are made easy to remember, it uses the python 2.6 argument parser library. As of now, software can be run just by typing amigos from any directory on the titron. as showed below:  
+Ex: to take a snapshot run: amigos camera -snap  
 # Weekly/Daily Updates
 ## 05/27/2019
 - Updated the GPS data collection script by adding new functions to save the nmea language data to the titron as .log file. 
 - Set the amigos III module 3 network, startup file, and more to match the amigos III module 1
-- Set up the GPS module on the amigos III module 3 to the specs to output data in binex and nmea language through the port b to the serial port ttyS0 of the titron. 
+- Set up the GPS module on the Amigos III module 3 to the specs to output data in binex and nmea language through the port b to the serial port ttyS0 of the titron. 
 - Tested the connection of the weather station to the amigos III module 3 (working fine after been fixed by Tim).
 ## week of 06/02/2019  
 - Write cpp code for the camera using onvif protocol  
