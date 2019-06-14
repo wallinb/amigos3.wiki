@@ -14,7 +14,7 @@ The AMIGOS Mk. III system is under active development by the AMIGOS team:
 * Rob Bauer
 * Ryan Weatherbee
 * Coovi Meha
-* ...
+* Sid Arora
 
 ### Hardware
 
