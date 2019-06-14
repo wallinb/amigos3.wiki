@@ -61,4 +61,13 @@ The amigos commands are made easy to remember, it uses the python 2.6 argument p
 - Set the amigos III module 3 network, startup file, and more to match the amigos III module 1
 - Set up the GPS module on the amigos III module 3 to the specs to output data in binex and nmea language through the port b to the serial port ttyS0 of the titron. 
 - Tested the connection of the weather station to the amigos III module 3 (working fine after been fixed by Tim).
-## 05/28/2019
+## week of 06/02/2019  
+- Write cpp code for the camera using onvif protocol  
+- Debug the onvif python code for the camera.  
+- Wrote python code for the camera to solve the memory issue encounter while running the initial code on the board  
+- Tested the new python code on the tritron board. The test was successful. The code consumes about 15 Mo of ram memory versus the 70 Mo ram initially (which crash the board). It took 5s for the tritron to take a picture, 15s to from position x=180,y=-90 to x=0,y=0 and 25s to execute above operation combined. The camera code is considered completed and is ready for use to set scheduling events and more. I was noticed that the zoom function of the camera can only work in the abosloute move set up. That is the camera cannot zoom when  
+ operating  on relative move set up  
+- Updated the IP address of all camera to 192.168.1.108. The password of all the cameras is the same.  
+- Created a new pull request for a merger to the master branch.  
+- ### Remarks: 
+- The camera rotates 360 degrees in the pan direction, 0 to 180 degrees and 0 t0 -180 The x=0 and y=0 is located at the cable connection on the camera. The till movement happened with 0 t0 45 degrees and 0 to -45 degrees. At 0 degree in the tilt, the camera lens faces the horizontal (straight) direction and -45 is upward while 45 is downward.
