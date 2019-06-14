@@ -6,8 +6,8 @@ The Titron board run on Linux, thus some functionality can only be accessed usin
 # IP Table  
 |  IP| Equipement | port|  
 |------------|-------------|---------|  
-|192.168.1.108|Camera|-|  
-|192.168.1.80|Tritron|-|  
+|192.168.1.108|Camera|80|  
+|192.168.1.80|Tritron|22|  
 |192.168.1.30|CR100x|(later)|  
 
 # Usages
