@@ -8,7 +8,7 @@ The Titron board run on Linux, thus some functionality can only be accessed usin
 |------------|-------------|---------|  
 |192.168.1.108|Camera|80|  
 |192.168.1.80|Tritron|22|  
-|192.168.1.30|CR100x|(later)|  
+|192.168.1.30|CR1000x|(later)|  
 
 # Usages
 |  Short cmd | Long cmd | Description|
@@ -35,13 +35,13 @@ The Titron board run on Linux, thus some functionality can only be accessed usin
 |------------|----------|-------------|
 |Power Control:  ||Control power on gpio pins  |
   |power |              |  Need one of the secondary arguments bellow  |
-  |-r_on|--router_on |   Router on  |
+  |-r_on| --router_on |   Router on  |
   |-r_off| --router_off | Router off  |
-  |-g_on|--gps_on |      GPS on  |
+  |-g_on| --gps_on |      GPS on  |
   |-g_off| --gps_off |    GPS off | 
-  |-w_on| --weather_on   Weather station on  |
-  |-w_off|--weather_off | Weather station off | 
-  |-off|--power_off |  power down all peripherals|  
+  |-w_on| --weather_on  | Weather station on  |
+  |-w_off| --weather_off | Weather station off | 
+  |-off| --power_off |  power down all peripherals|  
   |-on| --power_on |      power up all peripherals  |
 
 |  Short cmd | Long cmd | Description|
