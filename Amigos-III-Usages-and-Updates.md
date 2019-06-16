@@ -73,7 +73,10 @@ The commands in the table below are available to run the amigos software of the 
   |-h| --help|            Show this menu |-| 
 
 The amigos' commands are made easy to remember, it uses the python 2.6 argument parser library. As of now, software can be run just by typing amigos from any directory on the titron. as showed below:  
-Ex: to take a snapshot run: amigos camera -snap  
+Ex: to take a snapshot run:  
+…  
+amigos camera -snap  
+…  
 # Weekly/Daily Updates
 ## 05/27/2019
 - Updated the GPS data collection script by adding new functions to save the nmea language data to the titron as .log file. 
@@ -96,3 +99,5 @@ Ex: to take a snapshot run: amigos camera -snap
 - Tested the CR1000x python library with success on Linux desktop   
 - Restructured the GitHub file for better workflow  
 - Set up all the amigos' module to run the current code (cron, network, file system)
+- Design a mock test for the Monday 17th demo.
+- Updated the GPS module code to allow quick look up of geographic location.
