@@ -64,7 +64,7 @@ The commands in the table below are available to run the amigos software of the 
  |-p   |--pan|   Pan camera. Required a pan value in degree 0 to 180 or 0 to -180|-|
  |-snap      |--snapshot|         Take a snapshop. Pictures are saved in the picture folder  |-|
  | -z   |--zoom|         zoom in. required a zoom value in percent |-|
- | -combo |--combine_move| make combined move. The commad required pan,tilt,zoom (in that order) values. Ex: 40,-10,60 |-|
+ | -combo |--combine_move| make combined move. The commad required pan,tilt,zoom (in that order) values separate by comma. Ex: 40,-10,60 |-|
 
 
 |  Short cmd | Long cmd | Description|Avail|
