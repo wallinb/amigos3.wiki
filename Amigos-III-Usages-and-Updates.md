@@ -37,10 +37,10 @@ The commands in the table below are available to run the amigos software of the 
 |  Short cmd | Long cmd | Description|Avail|
 |------------|----------|-------------|---|
 |Set Watchdog: | |Change watchdog setup |-| 
-  |watchdog  ||            |View running watchdog setting  |-|
-  |-u|--update |         update the watchdog cycle|-|  
-  |-sl| --sleep |         Put board to sleep |-| 
-  |-d| --deactivate |     |deactivate watchdog from auto update  |-|
+  |watchdog  || Set watchdog to 1h cycle  |-|
+  |-u|--update | update the watchdog cycle|-|  
+  |-sl| --sleep | Put board to sleep |-| 
+  |-d| --deactivate |deactivate watchdog from auto update  |-|
 
 |  Short cmd | Long cmd | Description|Avail|
 |------------|----------|-------------|---|
