@@ -6,15 +6,17 @@ The AMIGOS I and II systems have been actively operational at multiple sites in 
 
 ## AMIGOS Mk. III
 
-The AMIGOS Mk. III system is under active development by the AMIGOS team:
+The AMIGOS Mk. III system is under active development by the AMIGOS team:  
 
-* Ted Scambos
-* Timothy White
-* Bruce Wallin
-* Rob Bauer
-* Ryan Weatherbee
-* Coovi Meha
-* Sid Arora
+|||
+|--------------|--------------|
+| Ted Scambos| Skylar Edwards|
+| Timothy White| Ryan Weatherbee|
+|Bruce Wallin| Coovi Meha|
+| Rob Bauer| Sid Arora|
+|-|-|
+|-|-|
+
 
 ### Hardware
 
