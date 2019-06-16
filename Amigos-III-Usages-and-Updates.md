@@ -94,10 +94,12 @@ amigos camera -snap
 - ### Remarks: 
 - The camera rotates 360 degrees in the pan direction, 0 to 180 degrees and 0 to 180 The position x=0 and y=0 is located at the cable connection on the camera. The tilt movement happened with 0 to 45 degrees and 0 to -45 degrees. At 0 degree in the tilt, the camera lens faces the horizontal (straight) direction and -45 is upward while 45 is downward.  
 ## Week of 06/09/2019  
-- Update firmware on GPS module of amigos A
+- Updated firmware on GPS module of amigos A
 - Updated the power management GPIO script  
 - Tested the CR1000x python library with success on Linux desktop   
 - Restructured the GitHub file for better workflow  
 - Set up all the amigos' module to run the current code (cron, network, file system)
-- Design a mock test for the Monday 17th demo.
-- Updated the GPS module code to allow quick look up of geographic location.
+- Tested the cr1000x library on the Tritron board  and Designed a mock test for Monday 17th demo.
+- Updated the GPS module code to allow quick lookup of the geographic location.
+- Updated the cr1000x python library for better integration into the Tritron board.
+- Tested the cr1000x library on the Tritron board 
