@@ -78,3 +78,4 @@ EMAC provides a development [SDK](http://wiki.emacinc.com/wiki/Getting_Started_w
 * [Vaisala WXT530 User Guide](https://www.vaisala.com/sites/default/files/documents/WXT530-Users-Guide-M211840EN.pdf)
 * [Iridium Short Burst Data Service Developers Guide](http://www.your-data-our-care.com/download/IRDM_IridiumSBDService.pdf)
 * [Iridium A3LA-RS Manual](http://www.nalresearch.com/Info/General%20Description%20of%20Model%20A3LA-RS%20(TN2012-02-V1.0).pdf)
+* [IP6600 Manual](https://www.dcbnet.com/manuals/IP6690manual.pdf)
