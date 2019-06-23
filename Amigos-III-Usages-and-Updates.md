@@ -103,3 +103,11 @@ amigos camera -snap
 - Updated the GPS module code to allow quick lookup of the geographic location.
 - Updated the cr1000x python library for better integration into the Tritron board.
 - Tested the cr1000x library on the Tritron board 
+## Week of 06/09/2019  
+- On Monday the team tried the mock test of the equipment without success because of the weather
+- Start work on the Iridium. Was able to send sdb messages using python on a Linux laptop
+- Set up the IP6600 device according to the configuration received from Bruce.
+- Debug the Iridium to allow communication on the Tritron without success
+- Figure out how to send commands to the GPS module  and started the rewrite of the GPS code 
+- Start scheduling script to alo=low the cold test in the upcoming week
+- Tried with the team on new equipment test on Thursday.
