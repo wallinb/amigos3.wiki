@@ -9,9 +9,12 @@ Here are the IPs for the peripheral that are using Ethernet communication protoc
 |  IP| Equipment | port|  
 |------------|-------------|---------|  
 |192.168.1.108|Camera|80|  
-|192.168.1.80|Tritron|22|  
-|192.168.1.30|CR1000x|6785|  
+|192.168.0.80|Tritron|22|  
+|192.168.0.30|CR1000x|6785|  
+|192.168.0.1|IP6600 |B|
 
+* The IPs has been changed to the range 192.168.0.*  
+* Camera IPs have not been updated
 # Usages
 The commands in the table below are available to run the amigos software of the Triton. It is important to note that not all the commands are available at this time  
 
