@@ -14,18 +14,38 @@ Here are the IPs for the peripheral that are using Ethernet communication protoc
 |192.168.0.1|IP6600 |B|
 
 * The IPs has been changed to the range 192.168.0.*  
-* Camera IPs have not been updated
-# Solar Reading
-To read the voltage at pin 4 do :
+* Camera IPs have not been updated  
+
+# Solar Reading  
+To start reading, the 5 voltage regular switch must be first enabled. The switch in at index 0x02 and bit 0x03.
+To anable it, run:
+```
+echo 0x02 > /sys/class/gpio/pwr_ctl/index
+echo 0x03 > /sys/class/gpio/pwr_ctl/data  
+```  
+
+To disable it, run:  
+```
+echo 0x02 > /sys/class/gpio/pwr_ctl/index
+echo 0x00 > /sys/class/gpio/pwr_ctl/data
+```  
+
+Note: This will switch off all the pin at the index 0x02. There should no issue on other sensors as the only sensor at pins index 0x02 is the solar sensor.  
+ 
+To read the voltage at pin 4 do :  
+
 ```
 echo 0 > /sys/class/gpio/mcp3208-gpio/index
 cat /sys/class/gpio/mcp3208-gpio/data
-```
+```  
+
 To read the solar sensor on pin 6, do
 ```
 echo 1 > /sys/class/gpio/mcp3208-gpio/index
-cat /sys/class/gpio/mcp3208-gpio/data
-```
+cat /sys/class/gpio/mcp3208-gpio/data  
+```  
+
+The voltage reading from the pins are hex formal with mVolt as unit and would need to be converted into decimal.
 # Usages
 The commands in the table below are available to run the amigos software of the Triton. It is important to note that not all the commands are available at this time  
 
@@ -86,14 +106,16 @@ The commands in the table below are available to run the amigos software of the 
 |Help:  ||show help menu |-| 
   |-h| --help|            Show this menu |-| 
 
-The amigos' commands are made easy to remember, it uses the python 2.6 argument parser library. As of now, software can be run just by typing amigos from any directory on the titron. as showed below:  
-Ex: to take a snapshot run:  
-…  
+The amigos' commands are made easy to remember, it uses the python 2.6 argument parser library. As of now, software can be run just by typing amigos from any directory on the tritron. as showed below:  
+Ex: to take a snapshot run:   
+
+``` 
 amigos camera -snap  
-…  
-# Weekly/Daily Updates
+``` 
+# Weekly/Daily Updates  
+
 ## 05/27/2019
-- Updated the GPS data collection script by adding new functions to save the nmea language data to the titron as .log file. 
+- Updated the GPS data collection script by adding new functions to save the nmea language data to the tritron as .log file. 
 - Set the amigos III module 3 network, startup file, and more to match the amigos III module 1
 - Set up the GPS module on the Amigos III module 3 to the specs to output data in binex and nmea language through the port b to the serial port ttyS0 of the titron. 
 - Tested the connection of the weather station to the amigos III module 3 (working fine after been fixed by Tim).
