@@ -15,6 +15,17 @@ Here are the IPs for the peripheral that are using Ethernet communication protoc
 
 * The IPs has been changed to the range 192.168.0.*  
 * Camera IPs have not been updated
+# Solar Reading
+To read the voltage at pin 4 do :
+```
+echo 0 > /sys/class/gpio/mcp3208-gpio/index
+cat /sys/class/gpio/mcp3208-gpio/data
+```
+To read the solar sensor on pin 6, do
+```
+echo 1 > /sys/class/gpio/mcp3208-gpio/index
+cat /sys/class/gpio/mcp3208-gpio/data
+```
 # Usages
 The commands in the table below are available to run the amigos software of the Triton. It is important to note that not all the commands are available at this time  
 
