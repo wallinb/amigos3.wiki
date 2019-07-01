@@ -135,7 +135,7 @@ amigos camera -snap
 - Tested the CR1000x python library with success on Linux desktop   
 - Restructured the GitHub file for better workflow  
 - Set up all the amigos' module to run the current code (cron, network, file system)
-- Tested the cr1000x library on the Tritron board  and Designed a mock test for Monday 17th demo.
+- Tested the cr1000x library on the Tritron board and Designed a mock test for Monday 17th demo.
 - Updated the GPS module code to allow quick lookup of the geographic location.
 - Updated the cr1000x python library for better integration into the Tritron board.
 - Tested the cr1000x library on the Tritron board 
@@ -145,5 +145,13 @@ amigos camera -snap
 - Set up the IP6600 device according to the configuration received from Bruce.
 - Debug the Iridium to allow communication on the Tritron without success
 - Figure out how to send commands to the GPS module  and started the rewrite of the GPS code 
-- Start scheduling script to alo=low the cold test in the upcoming week
-- Tried with the team on new equipment test on Thursday.
+- Start scheduling script to allow the cold test in the upcoming week
+- Tried with the team on new equipment test on Thursday.  
+## Week of 06/23/2019  
+- Wrote the Cold test schedule 1 and 2
+- Rewrote GPS script to improve performance
+- Reconfigured the watchdog module to improve performance (save 21 Mb ram memory )
+- Created a script to allow onboard temp and humidities to be retrieved
+- Integrated the Vaisala, solar sensor, cr1000x.
+- Wrote scheduler script for summer and winter schedule for easy configuration by the team
+- Updated the IPs of the devices from 192.168.1.* range to 192.168.0.* 
