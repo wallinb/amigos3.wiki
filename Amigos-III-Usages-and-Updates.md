@@ -8,7 +8,7 @@ Here are the IPs for the peripheral that are using Ethernet communication protoc
 
 |  IP| Equipment | port|  
 |------------|-------------|---------|  
-|192.168.1.108|Camera|80|  
+|192.168.0.108|Camera|80|  
 |192.168.0.80|Tritron|22|  
 |192.168.0.30|CR1000x|6785|  
 |192.168.0.1|IP6600 |B|
