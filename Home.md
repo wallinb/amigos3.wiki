@@ -14,7 +14,7 @@ The AMIGOS Mk. III system is under active development by the AMIGOS team:
 | Timothy White| Ryan Weatherbee|
 |Bruce Wallin| Coovi Meha|
 | Rob Bauer| Sid Arora|
-|-|-|
+|Raymie Fotherby|Jack Soltys|
 |-|-|
 
 
