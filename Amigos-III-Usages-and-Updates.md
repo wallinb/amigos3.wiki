@@ -155,3 +155,9 @@ amigos camera -snap
 - Integrated the Vaisala, solar sensor, cr1000x.
 - Wrote scheduler script for summer and winter schedule for easy configuration by the team
 - Updated the IPs of the devices from 192.168.1.* range to 192.168.0.* 
+## Week of 06/30/2019  
+- All GPS firmware up to date
+- complete redesign of amigos system logging 
+- Update software on amigos A and C
+- Troubleshoot the iridium SBD communication
+- fix bug in the amigos software and debug software for issues encountered at cold temp
