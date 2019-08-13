@@ -119,6 +119,7 @@ amigos camera -snap
 ## Solar Array Elements
 ## CR Array Elements
 ## Seabird Array Elements
+The Seabird array 
 ## Aquadopp Array Elements
 
 
