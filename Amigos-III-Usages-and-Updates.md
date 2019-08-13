@@ -114,7 +114,7 @@ Ex: to take a snapshot run:
 amigos camera -snap  
 ``` 
 
-## SBD Messages Key
+# SBD Messages Key
 
 # Weekly/Daily Updates  
 
