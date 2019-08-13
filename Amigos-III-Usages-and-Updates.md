@@ -106,6 +106,11 @@ The commands in the table below are available to run the amigos software of the 
 |Help:  ||show help menu |-| 
   |-h| --help|            Show this menu |-| 
 
+|  Short cmd | Long cmd | Description|Avail|
+|------------|----------|-------------|---|
+|Help:  ||show help menu |-| 
+  |-h| --help|            Show this menu |-| 
+
 The amigos' commands are made easy to remember, it uses the python 2.6 argument parser library. As of now, software can be run just by typing amigos from any directory on the tritron. as showed below:  
 Ex: to take a snapshot run:   
 
