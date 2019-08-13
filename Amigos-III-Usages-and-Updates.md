@@ -115,6 +115,12 @@ amigos camera -snap
 ``` 
 
 # SBD Messages Key
+## Weather Array Elements
+## Solar Array Elements
+## CR Array Elements
+## Seabird Array Elements
+## Aquadopp Array Elements
+
 
 # Weekly/Daily Updates  
 
