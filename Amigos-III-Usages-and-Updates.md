@@ -116,11 +116,23 @@ amigos camera -snap
 
 # SBD Messages Key
 ## Weather Array Elements
-
-|  Short cmd | Long cmd | Description|Avail|
-|------------|----------|-------------|---|
-|Help:  ||show help menu |-| 
-  |-h| --help|            Show this menu |-| 
+WX:[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+0 - Wind Direction Average (Degrees)
+1 - Wind Speed Average (m/s)
+2 - Air Temperature (Celsius)
+3 - Relative Humidity (%RH)
+4 - Air Pressure (hPa)
+5 - Rain Accumulation (mm)
+6 - Rain Duration (s)
+7 - Rain Intensity (mm/h)
+8 - Hail Accumulation (hits/cm^2)
+9 - Hail Duration (s)
+10 - Hail Intensity (hits/cm^2/hour)
+11 - Rain Peak Intensity (mm/h)
+12 - Hail Peak Intensity (hits/cm^2/hour)
+13 - Vaisala Heating Temperature (Celsius)
+14 - Vaisala Heating Voltage (Volts)
+15 - Vaisala Supply Voltage (Volts)
 
 ## Solar Array Elements
 ## CR Array Elements
