@@ -136,6 +136,11 @@ WX:[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
 15 - Vaisala Supply Voltage (Volts)  
 
 ## Solar Array Elements
+SO:[0,1]  
+  
+0 - Solar Sensor 1 Reading (milivolts)  
+1 - Solar Sensor 2 Reading (milivolts)  
+ 
 ## CR Array Elements
 ## Seabird Array Elements
 ## Aquadopp Array Elements
