@@ -168,8 +168,40 @@ CR:[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]
 21 - Snow Height Temp-Corrected Distance (meters)  
 
 ## Seabird Array Elements
-## Aquadopp Array Elements
+SB:[0,1,2,3,4]  
+  
+0 - Temperature (Celsius)  
+1 - Conductivity (S/m)  
+2 - Pressure (dbar)  
+3 - Date (Day Month Year)  
+4 - Hour when Reading was Taken  
 
+## Aquadopp Array Elements
+AQ:[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22]  
+  
+0 - Month  
+1 - Day  
+2 - Year  
+3 - Hour  
+4 - Error Code  
+5 - Status Code  
+6 - Velocity Beam 1/X/East (m/s)  
+7 - Velocity Beam 2/Y/North (m/s)  
+8 - Velocity Beam 3/Z/Up (m/s)  
+9 - Amplitude Beam 1 (counts)  
+10 - Amplitude Beam 2 (counts)  
+11 - Amplitude Beam 3 (counts)  
+12 - Battery (Volts)  
+13 - Sound Speed (m/s)  
+14 - Heading (degrees)  
+15 - Pitch (degrees)  
+16 - Roll (degrees)  
+17 - Pressure (dbar)  
+18 - Temperature (Celsius)  
+19 - Analog Input 1 (counts (0-65536))  
+20 - Analog Input 2 (counts (0-65536))  
+21 - Speed (m/s)  
+22 - Direction (degrees)  
 
 # Weekly/Daily Updates  
 
