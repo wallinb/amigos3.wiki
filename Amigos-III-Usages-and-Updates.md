@@ -116,10 +116,13 @@ amigos camera -snap
 
 # SBD Messages Key
 ## Weather Array Elements
+|  Short cmd | Long cmd | Description|Avail|
+|------------|----------|-------------|---|
+|Help:  ||show help menu |-| 
+  |-h| --help|            Show this menu |-| 
 ## Solar Array Elements
 ## CR Array Elements
 ## Seabird Array Elements
-The Seabird array 
 ## Aquadopp Array Elements
 
 
