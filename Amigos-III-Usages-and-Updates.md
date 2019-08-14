@@ -117,6 +117,7 @@ amigos camera -snap
 # SBD Messages Key
 ## Weather Array Elements
 WX:[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]  
+  
 0 - Wind Direction Average (Degrees)  
 1 - Wind Speed Average (m/s)  
 2 - Air Temperature (Celsius)  
