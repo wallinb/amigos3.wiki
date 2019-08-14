@@ -116,7 +116,7 @@ amigos camera -snap
 
 # SBD Messages Key
 ## Weather Array Elements
-|  Short cmd | Long cmd | Description|Avail|
+|  Array Element | Data Point | Unit|
 |------------|----------|-------------|---|
 |Help:  ||show help menu |-| 
   |-h| --help|            Show this menu |-| 
