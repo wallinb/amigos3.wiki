@@ -120,6 +120,10 @@ amigos camera -snap
 |------------|----------|-------------|---|
 |Help:  ||show help menu |-| 
   |-h| --help|            Show this menu |-| 
+|  Short cmd | Long cmd | Description|Avail|
+|------------|----------|-------------|---|
+|Help:  ||show help menu |-| 
+  |-h| --help|            Show this menu |-| 
 ## Solar Array Elements
 ## CR Array Elements
 ## Seabird Array Elements
