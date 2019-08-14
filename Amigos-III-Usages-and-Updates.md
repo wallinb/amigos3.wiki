@@ -163,9 +163,9 @@ CR:[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]
 16 - Temp 4.5 Meter Therm (Celsius)  
 17 - Temp 6.5 Meter Therm (Celsius)  
 18 - Temp 8.5 Meter Therm (Celsius)  
-19 - Snow Height Distance from Ground (meters)
-20 - Snow Height Quality
-21 - Snow Height Temp-Corrected Distance (meters)
+19 - Snow Height Distance from Ground (meters)  
+20 - Snow Height Quality  
+21 - Snow Height Temp-Corrected Distance (meters)  
 
 ## Seabird Array Elements
 ## Aquadopp Array Elements
