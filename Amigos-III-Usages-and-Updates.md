@@ -276,11 +276,11 @@ Transmit power level is set to HIGH
 Data Format is set to ASCII
 ****The Device ID should be set in the range of 20 to 28. If deployed with AMIGOS Box A, the ID’s of the two Aquadopps should be set to 20 and 21. For AMIGOS box B, the two Aquadopps should be set to 22 and 23. For AMIGOS Box C, the four Aquadopps should have ID’s 24, 25, 26, and 27.****
 
-https://drive.google.com/file/d/1R4SaIDyE0Y58XSmgfrpYMu0XsQCFdsr3/view?usp=sharing
+![](https://drive.google.com/file/d/1R4SaIDyE0Y58XSmgfrpYMu0XsQCFdsr3/view?usp=sharing)
 
 Figure 1
 
-https://drive.google.com/file/d/1Wgk07644IJOBLonCmquScKXFBpDc0W1X/view?usp=sharing
+![](https://drive.google.com/file/d/1Wgk07644IJOBLonCmquScKXFBpDc0W1X/view?usp=sharing)
 
 Figure 2
 
