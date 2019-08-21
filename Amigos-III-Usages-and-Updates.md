@@ -242,6 +242,7 @@ In order to control the time and date in which the SeaBird begins autonomous sam
 Send the command “#iiStartLater”. This will tell the SeaBird to begin Autonomous Sampling at the specified DareTime with a Sampling interval set in step 7.
 
 ****NOTE: Once this command is sent, the SeaBird does not allow commands to be sent which change the Autonomous Sampling setup. In order to change this setup after the command “#iiStartLater” has been sent, you must send the command “#iiStop”. Change the configuration and then resend “#iiStartLater”.****
+
 10. Disconnect the tester/setup box
 Once the deployment is setup on the instrument, you can remove the short piece of mooring line from the instrument’s IM coupler. The instrument is now ready to be attached to the mooring line which will be deployed.
 
