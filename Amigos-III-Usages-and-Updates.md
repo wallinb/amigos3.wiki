@@ -119,7 +119,7 @@ To prevent the Tritron board from going on sleep during maintenance, use the sle
 amigos sleep -OFF (Turn the sleep off and make sure to reactivate before leaving) 
 ``` 
 ``` 
-amigos camera -ON (Reactivate the sleep) 
+amigos sleep -ON (Reactivate the sleep) 
 ``` 
 # SBD Messages Key
 ## Weather Array Elements
