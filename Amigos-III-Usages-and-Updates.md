@@ -114,7 +114,13 @@ Ex: to take a snapshot run:
 ``` 
 amigos camera -snap  
 ``` 
-
+To prevent the Tritron board from going on sleep during maintenance, use the sleep open as follow  
+``` 
+amigos sleep -OFF (Turn the sleep off and make sure to reactivate before leaving) 
+``` 
+``` 
+amigos camera -ON (Reactivate the sleep) 
+``` 
 # SBD Messages Key
 ## Weather Array Elements
 WX:[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]  
@@ -294,12 +300,12 @@ Under the ‘Deployment’ menu, select ‘Start Recorder Deployment’. The fir
 date_time, Altitude, Longitude, Longitude_Dir, Latitude, Latitude_Dir, sat, spd_over_grnd
 ### GPS Array elements  
 [0,1,2,3,4,5,6,7,8]  
-0 - "GPS" 
-1 - date_time
-2 - Altitude (m)
-3 - Longitude (m)
-4 - Longitude_Dir 
-5 - Latitude (m)
-6 - Latitude_Dir  
-7 - sat 
-8 - spd_over_grnd (Kmph) 
+0 - "GPS"   
+1 - date_time  
+2 - Altitude (m)  
+3 - Longitude (m)  
+4 - Longitude_Dir   
+5 - Latitude (m)  
+6 - Latitude_Dir    
+7 - sat   
+8 - spd_over_grnd (Kmph)   
