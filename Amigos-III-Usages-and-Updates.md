@@ -12,9 +12,10 @@ Here are the IPs for the peripheral that are using Ethernet communication protoc
 |192.168.0.80|Tritron|22|  
 |192.168.0.30|CR1000x|6785|  
 |192.168.0.1|IP6600 |B|
+|192.168.0.50|windows |22|
 
 * The IPs has been changed to the range 192.168.0.*  
-* Camera IPs have not been updated  
+* New Camera IPs must be updated to  above
 
 # Solar Reading  
 To start reading, the 5 voltage regular switch must be first enabled. The switch in at index 0x02 and bit 0x03.
@@ -107,7 +108,7 @@ The commands in the table below are available to run the amigos software of the 
   |-h| --help|            Show this menu |-| 
 
 
-The amigos' commands are made easy to remember, it uses the python 2.6 argument parser library. As of now, software can be run just by typing amigos from any directory on the tritron. as showed below:  
+The amigos' commands are made easy to remember, it uses the python 2.6 argument parser library. As of now, the software can be run just by typing amigos from any directory on the tritron. as showed below:  
 Ex: to take a snapshot run:   
 
 ``` 
@@ -290,53 +291,15 @@ Once the Deployment Plan is correct, click ‘Apply’ and then click ‘OK.
 5. Start Aquadopp deployment
 Under the ‘Deployment’ menu, select ‘Start Recorder Deployment’. The first window that appears asks for the time at which the deployment should start. Set the date and time that you would like for the instrument to begin taking readings. This window will also require a name for the deployment. It is up to you whether or not you would like to save the deployment file. The next window sets the Instrument’s internal clock. It would be most convenient to set each Aquadopp to the computer’s time. This will ensure that all of the instruments’ clocks are synced to the same time before deployment. After setting the clocks, the instrument will attempt to run through impedance tests for the IM communication line. Follow the instructions that appear. Check to confirm that all of you chosen settings are the way you want them and click ‘Confirm’. The instrument is now set for deployment. Remove the serial connection from both the computer and the instrument.
 
-
-# Weekly/Daily Updates  
-
-## 05/27/2019
-- Updated the GPS data collection script by adding new functions to save the nmea language data to the tritron as .log file. 
-- Set the amigos III module 3 network, startup file, and more to match the amigos III module 1
-- Set up the GPS module on the Amigos III module 3 to the specs to output data in binex and nmea language through the port b to the serial port ttyS0 of the titron. 
-- Tested the connection of the weather station to the amigos III module 3 (working fine after been fixed by Tim).
-## week of 06/02/2019  
-- Write cpp code for the camera using onvif protocol  
-- Debug the onvif python code for the camera.  
-- Wrote python code for the camera to solve the memory issue encounter while running the initial code on the board  
-- Tested the new python code on the tritron board. The test was successful. The code consumes about 15 Mo of ram memory versus the 70 Mo ram initially (which crash the board). It took 5s for the tritron to take a picture, 15s to from position x=180,y=-90 to x=0,y=0 and 25s to execute above operation combined. The camera code is considered completed and is ready for use to set scheduling events and more. I was noticed that the zoom function of the camera can only work on absolute move set up. That is the camera cannot zoom when  
- operating  on relative move set up  
-- Updated the IP address of all camera to 192.168.1.108. The password of all the cameras is the same.  
-- Created a new pull request for a merger to the master branch.  
-- ### Remarks: 
-- The camera rotates 360 degrees in the pan direction, 0 to 180 degrees and 0 to 180 The position x=0 and y=0 is located at the cable connection on the camera. The tilt movement happened with 0 to 45 degrees and 0 to -45 degrees. At 0 degree in the tilt, the camera lens faces the horizontal (straight) direction and -45 is upward while 45 is downward.  
-## Week of 06/09/2019  
-- Updated firmware on GPS module of amigos A
-- Updated the power management GPIO script  
-- Tested the CR1000x python library with success on Linux desktop   
-- Restructured the GitHub file for better workflow  
-- Set up all the amigos' module to run the current code (cron, network, file system)
-- Tested the cr1000x library on the Tritron board and Designed a mock test for Monday 17th demo.
-- Updated the GPS module code to allow quick lookup of the geographic location.
-- Updated the cr1000x python library for better integration into the Tritron board.
-- Tested the cr1000x library on the Tritron board 
-## Week of 06/16/2019  
-- On Monday the team tried the mock test of the equipment without success because of the weather
-- Start work on the Iridium. Was able to send sdb messages using python on a Linux laptop
-- Set up the IP6600 device according to the configuration received from Bruce.
-- Debug the Iridium to allow communication on the Tritron without success
-- Figure out how to send commands to the GPS module  and started the rewrite of the GPS code 
-- Start scheduling script to allow the cold test in the upcoming week
-- Tried with the team on new equipment test on Thursday.  
-## Week of 06/23/2019  
-- Wrote the Cold test schedule 1 and 2
-- Rewrote GPS script to improve performance
-- Reconfigured the watchdog module to improve performance (save 21 Mb ram memory )
-- Created a script to allow onboard temp and humidities to be retrieved
-- Integrated the Vaisala, solar sensor, cr1000x.
-- Wrote scheduler script for summer and winter schedule for easy configuration by the team
-- Updated the IPs of the devices from 192.168.1.* range to 192.168.0.* 
-## Week of 06/30/2019  
-- All GPS firmware up to date
-- complete redesign of amigos system logging 
-- Update software on amigos A and C
-- Troubleshoot the iridium SBD communication
-- fix bug in the amigos software and debug software for issues encountered at cold temp
+date_time, Altitude, Longitude, Longitude_Dir, Latitude, Latitude_Dir, sat, spd_over_grnd
+### GPS Array elements  
+[0,1,2,3,4,5,6,7,8]  
+0 - "GPS" 
+1 - date_time
+2 - Altitude (m)
+3 - Longitude (m)
+4 - Longitude_Dir 
+5 - Latitude (m)
+6 - Latitude_Dir  
+7 - sat 
+8 - spd_over_grnd (Kmph) 
