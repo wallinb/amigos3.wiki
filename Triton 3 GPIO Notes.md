@@ -10,9 +10,9 @@ There are 4 other BATTLOAD outputs 1-4 available on each of the four serial port
 
 [[ images/triton3_connectors.jpg ]]
 
-BATTLOAD1 - DB9 JK2-BOT, BATTLOAD2 - DB9 JK2-TOP, BATTLOAD3 - DB9 JK3-BOT, BATTLOAD4 - DB9 JK3-TOP,   
+BATTLOAD1 - DB9 JK2-BOT, BATTLOAD2 - DB9 JK2-TOP, BATTLOAD3 - DB9 JK3-BOT, BATTLOAD4 - DB9 JK3-TOP,
 
-Any output is capable of 1A continuous, 2A peak for 250mS. 
+Any output is capable of 1A continuous, 2A peak for 250mS.
 Note the Triton3 has a 5A input fuse.
 For 99% of all applications the sum of all active outputs together with CPU consumption never goes beyond 3A peak at any one time.
 
