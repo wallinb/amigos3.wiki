@@ -86,3 +86,56 @@ Once the Deployment Plan is correct, click ‘Apply’ and then click ‘OK.
 
 5. Start Aquadopp deployment
 Under the ‘Deployment’ menu, select ‘Start Recorder Deployment’. The first window that appears asks for the time at which the deployment should start. Set the date and time that you would like for the instrument to begin taking readings. This window will also require a name for the deployment. It is up to you whether or not you would like to save the deployment file. The next window sets the Instrument’s internal clock. It would be most convenient to set each Aquadopp to the computer’s time. This will ensure that all of the instruments’ clocks are synced to the same time before deployment. After setting the clocks, the instrument will attempt to run through impedance tests for the IM communication line. Follow the instructions that appear. Check to confirm that all of you chosen settings are the way you want them and click ‘Confirm’. The instrument is now set for deployment. Remove the serial connection from both the computer and the instrument.
+
+
+## Example deployment IMM Configuration
+
+```
+> getCD
+<ConfigurationData DeviceType='SBE90554 IMM' SerialNumber='70005486'>
+<Settings ConfigType='2'
+DebugLevel='2'
+BaudRate='9600'
+HostID='Host ID not set'
+GdataStr='GDATA'
+HostPrompt='x'
+ModemPrompt='IMM>'
+DeviceID='86'
+EnableHostFlagWakeup='0'
+EnableHostFlagConfirm='0'
+EnableHostFlagTerm='0'
+EnableSerialIMMWakeup='1'
+EnableHostPromptConfirm='1'
+EnableHostServeOnPwrup='1'
+EnableAutoIMFlag='1'
+EnablePrompt='0'
+EnableHostWakeupCR='1'
+EnableHostWakeupBreak='0'
+EnableEcho='0'
+EnableSignalDetector='1'
+EnableToneDetect='0'
+EnableFullPwrTX='0'
+EnableBackSpace='1'
+EnableGDataToSample='0'
+EnableStripHostEcho='0'
+EnableBinaryData='1'
+SerialType='1'
+TermToHost='254'
+TermFromHost='254'
+SerialBreakLen='5'
+MaxNumSamples='40'
+GroupNumber='0'
+THOST0='0'
+THOST1='5'
+THOST2='1000'
+THOST3='12000'
+T
+HOST4='500'
+THOST5='5'
+TMODEM2='500'
+TMODEM3='18000'
+TMODEM4='100'
+/>
+</ConfigurationData>
+<Executed/>
+```
