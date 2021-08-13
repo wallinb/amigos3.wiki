@@ -1,0 +1,227 @@
+============================================================
+Deployment   : TARSAN
+Current time : 2019-12-30 22:45:01
+Start at     : 2019-12-30 22:43:09
+Comment:
+
+------------------------------------------------------------
+Measurement interval  (s) : 3600
+Average interval      (s) : 240
+Blanking distance     (m) : 0.50
+Measurement load      (%) : 4
+Power level               : HIGH
+Diagnostics interval(min) : N/A
+Diagnostics samples       : N/A
+Compass upd. rate     (s) : 1
+Coordinate System         : ENU
+Speed of sound      (m/s) : MEASURED
+Salinity            (ppt) : 35
+Analog input 1            : NONE
+Analog input 2            : NONE
+Analog input power out    : DISABLED
+Raw magnetometer out      : OFF
+File wrapping             : ON
+TellTale                  : OFF
+AcousticModem             : OFF
+Serial output             : OFF
+Baud rate                 : 9600
+------------------------------------------------------------
+Assumed duration   (days) : 1100.0
+Battery utilization   (%) : 87.0
+Battery level         (V) : 11.0
+Recorder size        (MB) : 9
+Recorder free space  (MB) : 8.964
+Memory required      (MB) : 1.1
+Vertical vel. prec (cm/s) : 0.7
+Horizon. vel. prec (cm/s) : 0.5
+------------------------------------------------------------
+Instrument ID             : AQD15180
+Head ID                   : A6L 9894
+Firmware version          : 3.42
+------------------------------------------------------------
+Inductive modem           : ENABLED
+Device ID                 : 20
+Transmit power level      : HIGH
+Data format               : ASCII
+Coupler impedance         : Test ignored (Z = 78)
+
+IMM configuration:
+<HardwareData DeviceType='SBE90554 IMM' SerialNumber='70005224'>
+<Manufacturer>Sea-Bird Electronics, Inc</Manufacturer>
+<HardwareVersion>41420K</HardwareVersion>
+<HardwareVersion>PCB Type 3, 10345B</HardwareVersion>
+<MfgDate>2018-12-07</MfgDate>
+<FirmwareVersion>1.14 Jan 13 2012 16:32:44</FirmwareVersion>
+<FirmwareLoader>MSP LOADER RS232 57.6K 2007-02-08</FirmwareLoader>
+</HardwareData>
+<StatusData DeviceType='SBE90554 IMM' SerialNumber='70005224'>
+<HostID>Host ID not set</HostID>
+<EventSummary numEvents='3'/>
+<Power><TransmitVoltage>8.9</TransmitVoltage></Power>
+<SampleDataSummary NumSamples='0' TotalLen='0' FreeMem='16384'/>
+<HostFileSummary Len='784' CRC='0x5B2DD62F'/>
+<LineStatus>IDLE</LineStatus>
+</StatusData>
+<ConfigurationData DeviceType='SBE90554 IMM' SerialNumber='70005224'>
+<Settings ConfigType='2'
+DebugLevel='2'
+BaudRate='9600'
+HostID='Host ID not set'
+GdataStr='GDATA'
+HostPrompt='x'
+ModemPrompt='IMM>'
+DeviceID='20'
+EnableHostFlagWakeup='0'
+EnableHostFlagConfirm='0'
+EnableHostFlagTerm='0'
+EnableSerialIMMWakeup='1'
+EnableHostPromptConfirm='0'
+EnableHostServeOnPwrup='0'
+EnableAutoIMFlag='1'
+EnablePrompt='1'
+EnableHostWakeupCR='0'
+EnableHostWakeupBreak='0'
+EnableEcho='0'
+EnableSignalDetector='1'
+EnableToneDetect='0'
+EnableFullPwrTX='1'
+EnableBackSpace='0'
+EnableGDataToSample='0'
+EnableStripHostEcho='0'
+EnableBinaryData='1'
+SerialType='0'
+TermToHost='254'
+TermFromHost='254'
+SerialBreakLen='5'
+MaxNumSamples='40'
+GroupNumber='0'
+THOST0='0'
+THOST1='5'
+THOST2='1000'
+THOST3='12000'
+THOST4='500'
+THOST5='5'
+TMODEM2='500'
+TMODEM3='18000'
+TMODEM4='100'
+/>
+</ConfigurationData>
+------------------------------------------------------------
+Aquadopp Deep Water Version 1.40.16
+Copyright (C) Nortek AS
+============================================================
+
+
+
+============================================================
+Deployment   : TARSAN
+Current time : 2019-12-30 23:06:54
+Start at     : 2019-12-30 23:05:34
+Comment:
+
+------------------------------------------------------------
+Measurement interval  (s) : 3600
+Average interval      (s) : 240
+Blanking distance     (m) : 0.50
+Measurement load      (%) : 4
+Power level               : HIGH
+Diagnostics interval(min) : N/A
+Diagnostics samples       : N/A
+Compass upd. rate     (s) : 1
+Coordinate System         : ENU
+Speed of sound      (m/s) : MEASURED
+Salinity            (ppt) : 35
+Analog input 1            : NONE
+Analog input 2            : NONE
+Analog input power out    : DISABLED
+Raw magnetometer out      : OFF
+File wrapping             : ON
+TellTale                  : OFF
+AcousticModem             : OFF
+Serial output             : OFF
+Baud rate                 : 9600
+------------------------------------------------------------
+Assumed duration   (days) : 1100.0
+Battery utilization   (%) : 87.0
+Battery level         (V) : 11.1
+Recorder size        (MB) : 9
+Recorder free space  (MB) : 8.964
+Memory required      (MB) : 1.1
+Vertical vel. prec (cm/s) : 0.7
+Horizon. vel. prec (cm/s) : 0.5
+------------------------------------------------------------
+Instrument ID             : AQD15180
+Head ID                   : A6L 9894
+Firmware version          : 3.42
+------------------------------------------------------------
+Inductive modem           : ENABLED
+Device ID                 : 20
+Transmit power level      : HIGH
+Data format               : ASCII
+Coupler impedance         : Z = 1555
+
+IMM configuration:
+<HardwareData DeviceType='SBE90554 IMM' SerialNumber='70005224'>
+<Manufacturer>Sea-Bird Electronics, Inc</Manufacturer>
+<HardwareVersion>41420K</HardwareVersion>
+<HardwareVersion>PCB Type 3, 10345B</HardwareVersion>
+<MfgDate>2018-12-07</MfgDate>
+<FirmwareVersion>1.14 Jan 13 2012 16:32:44</FirmwareVersion>
+<FirmwareLoader>MSP LOADER RS232 57.6K 2007-02-08</FirmwareLoader>
+</HardwareData>
+<StatusData DeviceType='SBE90554 IMM' SerialNumber='70005224'>
+<HostID>Host ID not set</HostID>
+<EventSummary numEvents='3'/>
+<Power><TransmitVoltage>8.9</TransmitVoltage></Power>
+<SampleDataSummary NumSamples='0' TotalLen='0' FreeMem='16384'/>
+<HostFileSummary Len='784' CRC='0xC40AA79B'/>
+<LineStatus>BUSY</LineStatus>
+</StatusData>
+<ConfigurationData DeviceType='SBE90554 IMM' SerialNumber='70005224'>
+<Settings ConfigType='2'
+DebugLevel='2'
+BaudRate='9600'
+HostID='Host ID not set'
+GdataStr='GDATA'
+HostPrompt='x'
+ModemPrompt='IMM>'
+DeviceID='20'
+EnableHostFlagWakeup='0'
+EnableHostFlagConfirm='0'
+EnableHostFlagTerm='0'
+EnableSerialIMMWakeup='1'
+EnableHostPromptConfirm='0'
+EnableHostServeOnPwrup='0'
+EnableAutoIMFlag='1'
+EnablePrompt='1'
+EnableHostWakeupCR='0'
+EnableHostWakeupBreak='0'
+EnableEcho='0'
+EnableSignalDetector='1'
+EnableToneDetect='0'
+EnableFullPwrTX='1'
+EnableBackSpace='0'
+EnableGDataToSample='0'
+EnableStripHostEcho='0'
+EnableBinaryData='1'
+SerialType='0'
+TermToHost='254'
+TermFromHost='254'
+SerialBreakLen='5'
+MaxNumSamples='40'
+GroupNumber='0'
+THOST0='0'
+THOST1='5'
+THOST2='1000'
+THOST3='12000'
+THOST4='500'
+THOST5='5'
+TMODEM2='500'
+TMODEM3='18000'
+TMODEM4='100'
+/>
+</ConfigurationData>
+------------------------------------------------------------
+Aquadopp Deep Water Version 1.40.16
+Copyright (C) Nortek AS
+============================================================
